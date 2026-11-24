@@ -97,6 +97,18 @@ window.SITE = {
       blurb: "Erielle completed her BSc in Biological Sciences at Nanyang Technological University in Singapore, where she developed an interest in bioinformatics. Her experience spans cardiovascular and cancer research, with a focus on analyzing bulk, single-cell, and spatial transcriptomics data to understand human disease at the molecular level. She loves singing, playing the piano/ukulele, and solving puzzle hunts in her spare time."
     }
     ,{
+      name: "Wesley Leong, BSc",
+      role: "Undergraduate Student",
+      photo: "assets/img/wesley-leong.jpg",
+      blurb: "Wesley completed his BSc in Life Sciences at the National University of Singapore. He is interested in how cells regulate RNA and in developing tools to study and control gene expression. Outside the lab, he enjoys exploring new cities and playing video games."
+    }
+    ,{
+      name: "Olivia Bai",
+      role: "Undergraduate Student",
+      photo: "assets/img/olivia-bai.jpg",
+      blurb: "Olivia is a final-year Biomedical Engineering undergraduate at the National University of Singapore. Her research experience includes CRISPR-based approaches, live-cell imaging, and spatial transcriptomics. She is particularly interested in understanding the spatiotemporal regulation of gene expression and protein localization, as well as developing imaging-based approaches to investigate these processes. Outside the lab, she enjoys ballet and movies."
+    }
+    ,{
       name: "You can be next!",
       role: "",
       photo: "assets/img/placeholder-cat.png",
