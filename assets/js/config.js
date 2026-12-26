@@ -158,6 +158,13 @@ window.SITE = {
   publications: [
     {
       year: 2026,
+      title: "Spatial single-cell transcriptome–translatome co-profiling in the ageing brain",
+      venue: "Nature",
+      authors: "Tian, J., Guo, J., Roy, A.R., Li, M., Zhou, Q., Ren, J., Zhou, Y., Castro Andrade, C.D., Zhang, Q., Wang, W.X., Tang, Z., Furniss, S., Lo, J.A., Hahn, O., Wang, X.#",
+      link: "https://doi.org/10.1038/s41586-026-11434-2"
+    },
+    {
+      year: 2026,
       title: "Subcellularly Resolved 3D Translatome in Mouse Oocytes and Early Embryos",
       venue: "bioRxiv",
       authors: "Ren, J., Furniss, S., Zhou, C., Zhou, H., Hagihara, Y., Wang, X., Zhang, Y.#",
